@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: white;
+}
+
+.app {
+  text-align: center;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(11, 18, 32, 0.9);
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  border-bottom: 1px solid #333;
+  z-index: 1000;
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.section {
+  padding: 100px 20px;
+}
+
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 span {
+  color: #3b82f6;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button.primary {
+  background: #3b82f6;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin: 5px;
+  color: white;
+}
+
+button.outline {
+  background: none;
+  border: 1px solid white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  margin: 5px;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.card.hover:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #111827;
+  color: white;
+}
+
+footer {
+  padding: 20px;
+  color: gray;
+}
+
+/* Accordion */
+.accordion-item {
+  margin-bottom: 10px;
+  text-align: left;
+  max-width: 600px;
+  margin: auto;
+}
+
+.accordion-title {
+  width: 100%;
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.accordion-content {
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    gap: 10px;
+    font-size: 12px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
